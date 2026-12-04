@@ -13,7 +13,7 @@ In remote areas, campuses, or disaster zones where cellular connectivity is unre
 
 ## Hardware & Tech Stack
 * **Microcontroller:** [e.g., ESP32 / Node Mcu esp8266]
-* **LoRa Transceiver:** [e.g., SX1278 (433 MHz) ]
+* **LoRa Transceiver:** [e.g., Ra-02/SX1278 (433 MHz) ]
 * **Language:** Embedded C++ (Arduino Framework)
 * **Key Libraries:** `LoRa.h`, `SPI.h`
 
